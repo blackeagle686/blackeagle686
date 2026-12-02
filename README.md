@@ -1,8 +1,10 @@
 <div align="center">
 
-## 🐦‍🔥 Building My AI EMPIRE.
+<h2><img src="./assets/empire-icon.svg" width="24" height="24" align="absmiddle" alt=""/> Building My AI EMPIRE.</h2>
 
-AI Infrastructure Engineer passionate about building scalable AI systems, vector databases, agent frameworks, and distributed inference pipelines. Exploring next-generation computing, including quantum computing and AI-native hardware, to advance the future of intelligent systems.
+AI Systems Engineer with hands-on experience designing and deploying production AI solutions, including Agentic AI workflows, RAG pipelines, computer vision applications, and scalable backend architectures. I focus on building modular, reliable systems that bridge machine learning with high-performance software engineering using Python, Rust, and C++.
+Beyond day-to-day application engineering, I explore real-time data pipelines, low-latency execution, and hardware-aware AI architectures aimed at making intelligent systems faster and more deterministic.
+🍂 I still value simplicity, calm thinking, and building systems that actually last.
 
 ---
 
