@@ -95,15 +95,15 @@ AI Systems Engineer building production Agentic AI, RAG, and computer vision sys
 
 <div align="center">
 
-**━━━━━━━━━━━━━━━━ Languages ━━━━━━━━━━━━━━━━**
+**━━━━━ Languages ━━━━━**
 
 [![Python](https://img.shields.io/badge/Python-0A0A0F?style=for-the-badge&logo=python&logoColor=FF4500)](https://python.org)
 [![CUDA](https://img.shields.io/badge/CUDA-0A0A0F?style=for-the-badge&logo=nvidia&logoColor=FF7A3D)](https://developer.nvidia.com/cuda-toolkit)
 [![C++](https://img.shields.io/badge/C++-0A0A0F?style=for-the-badge&logo=cplusplus&logoColor=FF7A3D)](https://isocpp.org)
 [![Bash](https://img.shields.io/badge/Bash-0A0A0F?style=for-the-badge&logo=gnubash&logoColor=FF9966)](https://www.gnu.org/software/bash/)
-[![SQL](https://img.shields.io/badge/SQL-0A0A0F?style=for-the-badge&logo=mysql&logoColor=FF4500)](https://www.mysql.com)
+[![SQL](https://img.shields.io/badge/SQL-0A0A0F?style=for-the-badge&logo=postgresql&logoColor=FF4500)](https://postgresql.org)
 
-**━━━━━━━━━━━━━━━━ AI / ML ━━━━━━━━━━━━━━━━**
+**━━━━━ AI / ML ━━━━━**
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-0A0A0F?style=for-the-badge&logo=pytorch&logoColor=FF4500)](https://pytorch.org)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-0A0A0F?style=for-the-badge&logo=tensorflow&logoColor=FF7A3D)](https://tensorflow.org)
@@ -111,14 +111,14 @@ AI Systems Engineer building production Agentic AI, RAG, and computer vision sys
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-0A0A0F?style=for-the-badge&logo=scikitlearn&logoColor=FF9966)](https://scikit-learn.org)
 [![OpenCV](https://img.shields.io/badge/OpenCV-0A0A0F?style=for-the-badge&logo=opencv&logoColor=FF7A3D)](https://opencv.org)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-0A0A0F?style=for-the-badge&logo=huggingface&logoColor=FF4500)](https://huggingface.co)
-[![LangChain](https://img.shields.io/badge/LangChain-0A0A0F?style=for-the-badge&logo=chainlink&logoColor=FF9966)](https://langchain.com)
+[![LangChain](https://img.shields.io/badge/LangChain-0A0A0F?style=for-the-badge&logo=langchain&logoColor=FF9966)](https://langchain.com)
 [![ONNX](https://img.shields.io/badge/ONNX-0A0A0F?style=for-the-badge&logo=onnx&logoColor=FF7A3D)](https://onnx.ai)
-[![NumPy](https://img.shields.io/badge/NumPy-0A0A0F?style=for-the-badge&logo=numpy&logoColor=FF4500)](https://numpy.org)
 [![YOLO](https://img.shields.io/badge/YOLO-0A0A0F?style=for-the-badge&logo=yolo&logoColor=FF7A3D)](https://docs.ultralytics.com)
 [![Transformers](https://img.shields.io/badge/Transformers-0A0A0F?style=for-the-badge&logo=huggingface&logoColor=FF9966)](https://huggingface.co/docs/transformers)
-[![LLMs](https://img.shields.io/badge/LLMs-0A0A0F?style=for-the-badge&logo=openai&logoColor=FF4500)](https://huggingface.co/models)
+[![Ollama](https://img.shields.io/badge/Ollama-0A0A0F?style=for-the-badge&logo=ollama&logoColor=FF4500)](https://ollama.com)
+[![OpenAI](https://img.shields.io/badge/OpenAI-0A0A0F?style=for-the-badge)](https://platform.openai.com)
 
-**━━━━━━━━━━━━━━━━ Backend, APIs & Async Systems ━━━━━━━━━━━━━━━━**
+**━━━━━ Backend, APIs & Async Systems ━━━━━**
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0A0A0F?style=for-the-badge&logo=fastapi&logoColor=FF4500)](https://fastapi.tiangolo.com)
 [![Django](https://img.shields.io/badge/Django-0A0A0F?style=for-the-badge&logo=django&logoColor=FF7A3D)](https://djangoproject.com)
@@ -126,15 +126,15 @@ AI Systems Engineer building production Agentic AI, RAG, and computer vision sys
 [![Pydantic](https://img.shields.io/badge/Pydantic-0A0A0F?style=for-the-badge&logo=pydantic&logoColor=FF7A3D)](https://docs.pydantic.dev)
 [![Celery](https://img.shields.io/badge/Celery-0A0A0F?style=for-the-badge&logo=celery&logoColor=FF4500)](https://docs.celeryq.dev)
 
-**━━━━━━━━━━━━━━━━ Databases & Vector DBs ━━━━━━━━━━━━━━━━**
+**━━━━━ Databases & Vector DBs ━━━━━**
 
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A0A0F?style=for-the-badge&logo=postgresql&logoColor=FF4500)](https://postgresql.org)
 [![Redis](https://img.shields.io/badge/Redis-0A0A0F?style=for-the-badge&logo=redis&logoColor=FF4500)](https://redis.io)
-[![ChromaDB](https://img.shields.io/badge/ChromaDB-0A0A0F?style=for-the-badge&logo=databricks&logoColor=FF9966)](https://trychroma.com)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-0A0A0F?style=for-the-badge)](https://trychroma.com)
 [![FAISS](https://img.shields.io/badge/FAISS-0A0A0F?style=for-the-badge&logo=meta&logoColor=FF7A3D)](https://github.com/facebookresearch/faiss)
-[![Qdrant](https://img.shields.io/badge/Qdrant-0A0A0F?style=for-the-badge&logo=vectorworks&logoColor=FF9966)](https://qdrant.tech)
+[![Qdrant](https://img.shields.io/badge/Qdrant-0A0A0F?style=for-the-badge)](https://qdrant.tech)
 
-**━━━━━━━━━━━━━━━━ DevOps & Tools ━━━━━━━━━━━━━━━━**
+**━━━━━ DevOps & Tools ━━━━━**
 
 [![Docker](https://img.shields.io/badge/Docker-0A0A0F?style=for-the-badge&logo=docker&logoColor=FF4500)](https://docker.com)
 [![Linux](https://img.shields.io/badge/Linux-0A0A0F?style=for-the-badge&logo=linux&logoColor=FF7A3D)](https://kernel.org)
