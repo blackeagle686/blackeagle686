@@ -28,7 +28,7 @@ AI Infrastructure Engineer passionate about building scalable AI systems, vector
 <!-- ① IRYM SDK -->
 <div align="center">
 <a href="https://github.com/blackeagle686/IRYM_sdk">
-<img src="./new_cards/phx-ai-card.jpeg" width="100%" alt="phx-ai"/>
+<img src="./new_cards/phx-ai-card.webp" width="100%" alt="phx-ai"/>
 </a>
 </div>
 
@@ -37,7 +37,7 @@ AI Infrastructure Engineer passionate about building scalable AI systems, vector
 <!-- ② Athar-AI -->
 <div align="center">
 <a href="https://github.com/blackeagle686/athar-ai">
-<img src="./new_cards/athar_ai_card.jpeg" width="100%" alt="athar-ai"/>
+<img src="./new_cards/athar_ai_card.webp" width="100%" alt="athar-ai"/>
 </a>
 </div>
 
@@ -46,7 +46,7 @@ AI Infrastructure Engineer passionate about building scalable AI systems, vector
 <!-- ③ Shinobu-Agent -->
 <div align="center">
 <a href="https://github.com/blackeagle686/shinobu-agent">
-<img src="./new_cards/sh_agent_card.jpeg" width="100%" alt="sh_agent"/>
+<img src="./new_cards/sh_agent_card.webp" width="100%" alt="sh_agent"/>
 </a>
 </div>
 
@@ -55,7 +55,7 @@ AI Infrastructure Engineer passionate about building scalable AI systems, vector
 <!-- ④ PHX-Vector -->
 <div align="center">
 <a href="https://github.com/blackeagle686/vec_db">
-<img src="./new_cards/phx-vector-card.jpeg" width="100%" alt="phx_vector"/>
+<img src="./new_cards/phx-vector-card.webp" width="100%" alt="phx_vector"/>
 </a>
 </div>
 
@@ -64,7 +64,7 @@ AI Infrastructure Engineer passionate about building scalable AI systems, vector
 <!-- ② Ashborn-Agent -->
 <div align="center">
 <a href="https://github.com/blackeagle686/ashborn-agent">
-<img src="./new_cards/ashborn_agent_card.jpeg" width="100%" alt="Ashborn Agent"/>
+<img src="./new_cards/ashborn_agent_card.webp" width="100%" alt="Ashborn Agent"/>
 </a>
 </div>
 
