@@ -113,15 +113,18 @@ AI Systems Engineer building production Agentic AI, RAG, and computer vision sys
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-0A0A0F?style=for-the-badge&logo=huggingface&logoColor=FF4500)](https://huggingface.co)
 [![LangChain](https://img.shields.io/badge/LangChain-0A0A0F?style=for-the-badge&logo=chainlink&logoColor=FF9966)](https://langchain.com)
 [![ONNX](https://img.shields.io/badge/ONNX-0A0A0F?style=for-the-badge&logo=onnx&logoColor=FF7A3D)](https://onnx.ai)
+[![NumPy](https://img.shields.io/badge/NumPy-0A0A0F?style=for-the-badge&logo=numpy&logoColor=FF4500)](https://numpy.org)
+[![YOLO](https://img.shields.io/badge/YOLO-0A0A0F?style=for-the-badge&logo=yolo&logoColor=FF7A3D)](https://docs.ultralytics.com)
+[![Transformers](https://img.shields.io/badge/Transformers-0A0A0F?style=for-the-badge&logo=huggingface&logoColor=FF9966)](https://huggingface.co/docs/transformers)
+[![LLMs](https://img.shields.io/badge/LLMs-0A0A0F?style=for-the-badge&logo=openai&logoColor=FF4500)](https://huggingface.co/models)
 
-**━━━━━━━━━━━━━━━━ Backend & APIs ━━━━━━━━━━━━━━━━**
+**━━━━━━━━━━━━━━━━ Backend, APIs & Async Systems ━━━━━━━━━━━━━━━━**
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0A0A0F?style=for-the-badge&logo=fastapi&logoColor=FF4500)](https://fastapi.tiangolo.com)
 [![Django](https://img.shields.io/badge/Django-0A0A0F?style=for-the-badge&logo=django&logoColor=FF7A3D)](https://djangoproject.com)
-[![Flask](https://img.shields.io/badge/Flask-0A0A0F?style=for-the-badge&logo=flask&logoColor=FF9966)](https://flask.palletsprojects.com)
-[![GraphQL](https://img.shields.io/badge/GraphQL-0A0A0F?style=for-the-badge&logo=graphql&logoColor=FF4500)](https://graphql.org)
-[![Axum](https://img.shields.io/badge/Axum-0A0A0F?style=for-the-badge&logo=rust&logoColor=F74C00)](https://github.com/tokio-rs/axum)
-[![Tokio](https://img.shields.io/badge/Tokio-0A0A0F?style=for-the-badge&logo=rust&logoColor=F74C00)](https://tokio.rs)
+[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0A0A0F?style=for-the-badge&logo=sqlalchemy&logoColor=FF9966)](https://sqlalchemy.org)
+[![Pydantic](https://img.shields.io/badge/Pydantic-0A0A0F?style=for-the-badge&logo=pydantic&logoColor=FF7A3D)](https://docs.pydantic.dev)
+[![Celery](https://img.shields.io/badge/Celery-0A0A0F?style=for-the-badge&logo=celery&logoColor=FF4500)](https://docs.celeryq.dev)
 
 **━━━━━━━━━━━━━━━━ Databases & Vector DBs ━━━━━━━━━━━━━━━━**
 
