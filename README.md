@@ -2,9 +2,7 @@
 
 <h2><img src="./assets/empire-icon.svg" width="24" height="24" align="absmiddle" alt=""/> Building My AI EMPIRE.</h2>
 
-AI Systems Engineer with hands-on experience designing and deploying production AI solutions, including Agentic AI workflows, RAG pipelines, computer vision applications, and scalable backend architectures. I focus on building modular, reliable systems that bridge machine learning with high-performance software engineering using Python, Rust, and C++.
-Beyond day-to-day application engineering, I explore real-time data pipelines, low-latency execution, and hardware-aware AI architectures aimed at making intelligent systems faster and more deterministic.
-🍂 I still value simplicity, calm thinking, and building systems that actually last.
+AI Systems Engineer building production Agentic AI, RAG, and computer vision systems in Python, Rust, and C++. Focused on low-latency, deterministic, hardware-aware architectures—guided by simplicity, calm thinking, and building systems that last.
 
 ---
 
@@ -100,9 +98,9 @@ Beyond day-to-day application engineering, I explore real-time data pipelines, l
 **━━━━━━━━━━━━━━━━ Languages ━━━━━━━━━━━━━━━━**
 
 [![Python](https://img.shields.io/badge/Python-0A0A0F?style=for-the-badge&logo=python&logoColor=FF4500)](https://python.org)
-[![Rust](https://img.shields.io/badge/Rust-0A0A0F?style=for-the-badge&logo=rust&logoColor=FF7A3D)](https://rust-lang.org)
+[![CUDA](https://img.shields.io/badge/CUDA-0A0A0F?style=for-the-badge&logo=nvidia&logoColor=FF7A3D)](https://developer.nvidia.com/cuda-toolkit)
 [![C++](https://img.shields.io/badge/C++-0A0A0F?style=for-the-badge&logo=cplusplus&logoColor=FF7A3D)](https://isocpp.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-0A0A0F?style=for-the-badge&logo=javascript&logoColor=FF9966)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Bash](https://img.shields.io/badge/Bash-0A0A0F?style=for-the-badge&logo=gnubash&logoColor=FF9966)](https://www.gnu.org/software/bash/)
 [![SQL](https://img.shields.io/badge/SQL-0A0A0F?style=for-the-badge&logo=mysql&logoColor=FF4500)](https://www.mysql.com)
 
 **━━━━━━━━━━━━━━━━ AI / ML ━━━━━━━━━━━━━━━━**
