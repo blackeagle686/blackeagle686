@@ -44,13 +44,13 @@ AI Systems Engineer building production Agentic AI, RAG, and computer vision sys
 <br/>
 
 <!-- ③ Shinobu-Agent -->
-<div align="center">
+<!-- <div align="center">
 <a href="https://github.com/blackeagle686/shinobu-agent">
 <img src="./new_cards/sh_agent_card.webp" width="100%" alt="sh_agent"/>
 </a>
 </div>
 
-<br/>
+<br/> -->
 
 <!-- ④ PHX-Vector -->
 <div align="center">
